@@ -48,8 +48,8 @@
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data
                     android:scheme="https"
-                    android:host="richardpeluche.github.io"
-                    android:pathPrefix="/ricchary" />
+                    android:host="ricchary.com"
+                    android:pathPrefix="/app" />
             </intent-filter>
         </activity>
 

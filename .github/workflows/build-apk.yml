@@ -114,7 +114,7 @@ jobs:
           LAUNCH=$(echo "$RES_OUT" | grep -o 'https://[^" ]*' | head -1)
           # Segunda lectura independiente: la tabla de recursos compilada del modulo base
           LAUNCH_PB=$(unzip -p "$AAB" base/resources.pb 2>/dev/null \
-            | grep -a -o 'https://richardpeluche\.github\.io/[A-Za-z0-9._/-]*' | sort -u | tr '\n' ' ')
+            | grep -a -o 'https://ricchary\.com/[A-Za-z0-9._/-]*' | sort -u | tr '\n' ' ')
           [ -n "$LAUNCH" ] || { echo "Salida de bundletool dump resources:"; echo "$RES_OUT"; }
 
           echo "=================================================="
@@ -152,9 +152,9 @@ jobs:
           [ "$PKG"   = "com.ricchary.cotizaciones" ] || { echo "::error::package=$PKG, se esperaba com.ricchary.cotizaciones."; FAIL=1; }
           [ "$MSDK"  = "21"    ] || { echo "::error::minSdkVersion=$MSDK, se esperaba 21."; FAIL=1; }
           [ "$TSDK"  = "36"    ] || { echo "::error::targetSdkVersion=$TSDK, se esperaba 36. Play lo rechazara."; FAIL=1; }
-          [ "$VCODE" = "4"     ] || { echo "::error::versionCode=$VCODE, se esperaba 4."; FAIL=1; }
-          [ "$VNAME" = "2.0.0" ] || { echo "::error::versionName=$VNAME, se esperaba 2.0.0."; FAIL=1; }
-          [ "$LAUNCH" = "https://richardpeluche.github.io/ricchary-v2/" ] || { echo "::error::launchUrl=$LAUNCH, se esperaba la de ricchary-v2."; FAIL=1; }
+          [ "$VCODE" = "5"     ] || { echo "::error::versionCode=$VCODE, se esperaba 5."; FAIL=1; }
+          [ "$VNAME" = "2.1.0" ] || { echo "::error::versionName=$VNAME, se esperaba 2.1.0."; FAIL=1; }
+          [ "$LAUNCH" = "https://ricchary.com/app/" ] || { echo "::error::launchUrl=$LAUNCH, se esperaba https://ricchary.com/app/."; FAIL=1; }
           # Una firma vacia (certificado no encontrado) tambien es fallo, no se ignora
           if [ -z "$SHA_AAB" ] || [ "$SHA_AAB" != "$SHA_KEY" ]; then
             echo "::error::La firma del AAB no se pudo leer o NO coincide con el keystore. NO subir a Play."; FAIL=1
@@ -168,14 +168,14 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: RICCHARY-APK-2.0.0-run${{ github.run_number }}
+          name: RICCHARY-APK-2.1.0-run${{ github.run_number }}
           path: android/app/build/outputs/apk/release/*.apk
           retention-days: 30
 
       - name: Upload AAB artifact
         uses: actions/upload-artifact@v4
         with:
-          name: RICCHARY-AAB-2.0.0-run${{ github.run_number }}
+          name: RICCHARY-AAB-2.1.0-run${{ github.run_number }}
           path: android/app/build/outputs/bundle/release/*.aab
           retention-days: 30
 
