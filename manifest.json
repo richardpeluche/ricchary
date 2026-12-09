@@ -1,10 +1,10 @@
 {
-  "id": "https://ricchary.netlify.app/ricchary/",
+  "id": "https://ricchary.com/ricchary/",
   "name": "RICCHARY - Sistema de Cotizaciones",
   "short_name": "RICCHARY",
   "description": "Cotiza, factura y gestiona tus pedidos desde cualquier dispositivo.",
-  "start_url": "https://ricchary.netlify.app/ricchary/index.html",
-  "scope": "https://ricchary.netlify.app/ricchary/",
+  "start_url": "https://ricchary.com/ricchary/index.html",
+  "scope": "https://ricchary.com/ricchary/",
   "display": "standalone",
   "background_color": "#1565C0",
   "theme_color": "#1565C0",
