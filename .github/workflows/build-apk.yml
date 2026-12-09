@@ -150,7 +150,7 @@ jobs:
 
           FAIL=0
           [ "$PKG"   = "com.ricchary.cotizaciones" ] || { echo "::error::package=$PKG, se esperaba com.ricchary.cotizaciones."; FAIL=1; }
-          [ "$MSDK"  = "21"    ] || { echo "::error::minSdkVersion=$MSDK, se esperaba 21."; FAIL=1; }
+          [ "$MSDK"  = "24"    ] || { echo "::error::minSdkVersion=$MSDK, se esperaba 24."; FAIL=1; }
           [ "$TSDK"  = "36"    ] || { echo "::error::targetSdkVersion=$TSDK, se esperaba 36. Play lo rechazara."; FAIL=1; }
           [ "$VCODE" = "5"     ] || { echo "::error::versionCode=$VCODE, se esperaba 5."; FAIL=1; }
           [ "$VNAME" = "2.1.0" ] || { echo "::error::versionName=$VNAME, se esperaba 2.1.0."; FAIL=1; }

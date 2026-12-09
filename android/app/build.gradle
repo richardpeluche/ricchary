@@ -6,7 +6,7 @@ android {
 
     defaultConfig {
         applicationId 'com.ricchary.cotizaciones'
-        minSdkVersion 21
+        minSdkVersion 24
         targetSdkVersion 36
         versionCode 5
         versionName "2.1.0"
