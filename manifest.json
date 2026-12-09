@@ -1,10 +1,10 @@
 {
-  "id": "https://richardpeluche.github.io/ricchary/",
+  "id": "https://ricchary.netlify.app/ricchary/",
   "name": "RICCHARY - Sistema de Cotizaciones",
   "short_name": "RICCHARY",
   "description": "Cotiza, factura y gestiona tus pedidos desde cualquier dispositivo.",
-  "start_url": "https://richardpeluche.github.io/ricchary/index.html",
-  "scope": "https://richardpeluche.github.io/ricchary/",
+  "start_url": "https://ricchary.netlify.app/ricchary/index.html",
+  "scope": "https://ricchary.netlify.app/ricchary/",
   "display": "standalone",
   "background_color": "#1565C0",
   "theme_color": "#1565C0",
