@@ -10576,7 +10576,7 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
       <div><b>CAMISETAS</b><span>AL POR MAYOR</span></div>
       <p>Para revendedores, eventos y pedidos grandes. Precios desde 20 y 50 unidades.</p>
     </div>
-    <div class="c4 card rev in" data-cat="camisetas">
+    <div class="c6 card rev in" data-cat="camisetas">
       <div class="may-head" style="background:#E85D5D"><span>KIANA BLANCA</span></div>
       <div class="cinfo">
         <div class="ccat">Camisetas al por mayor</div>
@@ -10595,7 +10595,26 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
         </div>
       </div>
     </div>
-    <div class="c4 card rev in" data-cat="camisetas">
+    <div class="c6 card rev in" data-cat="camisetas">
+      <div class="cimg"><div class="img-slot"><img loading="lazy" decoding="async" width="900" height="672" alt="Tela microperforada Dry-Fit – RICCHARY" src="img/camiseta-dryfit-tela.webp" class="slot-photo"></div><span class="bdg" style="background:#1565C0;color:#fff">Deportiva</span></div>
+      <div class="cinfo">
+        <div class="ccat">Camisetas al por mayor</div>
+        <h3 class="cname">Camiseta Dry-Fit microperforada</h3>
+        <p class="cdesc"><strong class="csub">Para deportistas exigentes y maratón</strong><br>100% poliéster transpirable, secado rápido, ligera y elástica. Ideal para sublimación. Personalización aparte.</p>
+        <div class="ctags"><span class="tag">Dry-Fit</span><span class="tag">Secado rápido</span><span class="tag">Transpirable</span></div>
+        <div class="calc" data-pid="m4">
+          <div class="calc-title">Precio por cantidad</div>
+          <div class="tiers" id="tiers_m4"></div>
+          <div class="pers" id="pers_m4"><div class="calc-title">Personalización</div><label><input type="radio" name="pers_m4" value="0" checked onchange="setPers('m4',0)"> Sin logo</label><label><input type="radio" name="pers_m4" value="0.5" onchange="setPers('m4',0.5)"> Logo en pecho 10 cm <b>+$0.50</b></label><label><input type="radio" name="pers_m4" value="0.8" onchange="setPers('m4',0.8)"> Logo grande <b>+$0.80</b></label></div>
+          <div class="qty-row">
+            <div class="qty-ctrl"><button class="qty-btn" onclick="qty('m4',-1)">−</button><input type="number" class="qty-in" id="qty_m4" value="50" min="50" max="99999" oninput="calc('m4')"><button class="qty-btn" onclick="qty('m4',1)">+</button></div>
+            <div class="calc-out"><div class="calc-unit"><strong id="unit_m4">—</strong> c/u</div><div class="calc-total" id="total_m4">—</div></div>
+          </div>
+          <button class="calc-wa" onclick="waCalc('m4','Camiseta Dry-Fit microperforada (al por mayor)')"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.88 11.88 0 0012.05 0C5.44 0 .08 5.36.08 11.97c0 2.11.55 4.17 1.6 5.99L0 24l6.2-1.63a11.93 11.93 0 005.85 1.5h.01c6.6 0 11.97-5.36 11.97-11.97 0-3.19-1.24-6.19-3.51-8.42z"></path></svg> Pedir esta cantidad</button>
+        </div>
+      </div>
+    </div>
+    <div class="c6 card rev in" data-cat="camisetas">
       <div class="may-head" style="background:#7C4DDB"><span>KIANA SUBLIMADA</span></div>
       <div class="cinfo">
         <div class="ccat">Camisetas al por mayor</div>
@@ -10614,7 +10633,7 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
         </div>
       </div>
     </div>
-    <div class="c4 card rev in" data-cat="camisetas">
+    <div class="c6 card rev in" data-cat="camisetas">
       <div class="cimg"><div class="img-slot"><img loading="lazy" decoding="async" width="900" height="900" alt="Camiseta Jersey o algodón – RICCHARY" src="img/camiseta-algodon-jersey.webp" class="slot-photo"></div><span class="bdg" style="background:#1FAE93;color:#fff">Al por mayor</span></div>
       <div class="cinfo">
         <div class="ccat">Camisetas al por mayor</div>
@@ -11549,7 +11568,8 @@ const PRICES={  g1:[[6,3.50],[12,2.00],[100,1.70],[1000,1.30]],
   sb2:[[50,1.25],[100,1.10]],
   m1:[[50,2.50],[500,1.80]],
   m2:[[20,7.00],[500,5.00]],
-  m3:[[50,6.50],[100,5.75],[501,5.25]]
+  m3:[[50,6.50],[100,5.75],[501,5.25]],
+  m4:[[50,4.50],[500,3.80]]
 };
 const PERS={};
 function setPers(pid,v){PERS[pid]=v;calc(pid)}
@@ -11562,7 +11582,7 @@ function giftFor(pid,q){return FREE[pid]?Math.floor(q/FREE[pid]):0}
 function giftLine(pid,q){var g=giftFor(pid,q);return g>0?'\n\uD83C\uDF81 Incluye '+g+' de regalo (recibes '+(q+g)+')':''}
 function refLine(){return '\n\n[ref: '+SRC+']'}
 
-const CONTACT={m1:1,g2:1,g3:1,j1:1,j3:1,j4:1,j5:1,v1:1,v2:1,v3:1,ch1:1};
+const CONTACT={m1:1,m4:1,g2:1,g3:1,j1:1,j3:1,j4:1,j5:1,v1:1,v2:1,v3:1,ch1:1};
 
 const NUM_WA='593988928651';
 
