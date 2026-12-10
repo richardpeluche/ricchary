@@ -86,8 +86,14 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;height:60px;display:flex;ali
 .pill:hover{border-color:var(--teal);color:var(--teal)}.pill.on{border-color:var(--mag);color:var(--mag);background:rgba(232,23,122,.05)}
 
 .pgrid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--g)}
-.may-banner{grid-column:span 12;display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding:22px 26px;border-radius:20px;margin-top:10px;background:repeating-linear-gradient(135deg,rgba(255,255,255,.08) 0 18px,transparent 18px 36px),linear-gradient(120deg,#FF6B4A,#FFA53D 60%,#FFC93C);color:#14213d}
-.may-banner b{display:block;font-size:clamp(30px,5vw,46px);font-weight:900;letter-spacing:-.02em;line-height:1}
+.cat-head{grid-column:span 12;display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding:26px 28px;border-radius:20px;margin-top:26px;scroll-margin-top:80px}
+.cat-head:first-child{margin-top:0}
+.cat-head b{display:block;font-size:clamp(30px,5vw,50px);font-weight:900;letter-spacing:-.02em;line-height:1}
+.cat-head span{display:inline-block;margin-top:8px;font-weight:800;font-size:13px;letter-spacing:.08em;padding:5px 14px;border-radius:980px}
+.cat-head p{flex:1 1 220px;font-size:15px;font-weight:600;margin:0;opacity:.92;text-align:right}
+@media(max-width:640px){.cat-head{padding:20px;margin-top:18px}.cat-head p{text-align:left}}
+.may-banner{grid-column:span 12;display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding:18px 24px;border-radius:20px;margin-top:10px;scroll-margin-top:80px;background:repeating-linear-gradient(135deg,rgba(255,255,255,.08) 0 18px,transparent 18px 36px),linear-gradient(120deg,#FF6B4A,#FFA53D 60%,#FFC93C);color:#14213d}
+.may-banner b{display:block;font-size:clamp(24px,3.6vw,34px);font-weight:900;letter-spacing:-.02em;line-height:1}
 .may-banner span{display:inline-block;margin-top:6px;background:#14213d;color:#fff;font-weight:800;font-size:13px;letter-spacing:.08em;padding:5px 14px;border-radius:980px}
 .may-banner p{flex:1 1 240px;font-size:15px;font-weight:600;margin:0;color:#2a1a0a}
 .may-head{aspect-ratio:16/7;display:flex;align-items:center;justify-content:center;border-radius:16px 16px 0 0;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.12) 0 16px,transparent 16px 32px)!important}
@@ -339,7 +345,8 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
   <div class="shd rev in"><div class="sey ey-m">Catálogo 2027</div><h2 class="st em-m">Prendas para tu<br><em>identidad corporativa</em></h2><p class="ssub">Elige la cantidad y mira el precio al instante. Logo frontal bordado incluido en todos los productos.</p></div>
   <div class="pills rev in"><button class="pill on" data-f="all">Todos</button><button class="pill" data-f="gorras">Gorras</button><button class="pill" data-f="camisetas">Polos &amp; Camisetas</button><button class="pill" data-f="chaquetas">Chaquetas Promo</button><button class="pill" data-f="chalecos">Chalecos &amp; Chompas</button><button class="pill" data-f="sportbags">Sportbags</button></div>
   <div class="pgrid" id="productGrid">
-    <div class="c7 card rev in" data-cat="gorras" id="gorras">
+    <div class="cat-head rev in" data-cat="gorras" id="gorras" style="background:repeating-linear-gradient(135deg,rgba(255,255,255,.08) 0 18px,transparent 18px 36px),linear-gradient(120deg,#E8177A,#FF5FA2);color:#fff"><div><b>GORRAS</b><span style="background:#fff;color:#14213d">PUBLICITARIAS Y PREMIUM</span></div><p>Bordado incluido. Desde 6 unidades.</p></div>
+    <div class="c7 card rev in" data-cat="gorras">
       <div class="cimg"><div class="img-slot" id="slot_g1"><img loading="lazy" decoding="async" width="900" height="252" alt="Gorra Trucker Malla Simple – RICCHARY Publicidad Textil" src="img/gorra-trucker-malla-simple.webp" class="slot-photo"><div class="cimg-inner"><div class="cimg-icon"><svg width="18" height="18" fill="none" stroke="#bbb" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg></div><div class="cimg-lbl">gorra trucker malla si</div></div></div><span class="bdg bdg-mag">⭐ Más pedida</span></div>
       <div class="cinfo">
         <div class="ccat">Gorras</div>
@@ -376,7 +383,7 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
         </div>
       </div>
     </div>
-    <div class="c4 card rev in" data-cat="gorras">
+    <div class="c6 card rev in" data-cat="gorras">
       <div class="cimg"><div class="img-slot" id="slot_g3"><img loading="lazy" decoding="async" width="900" height="600" alt="Gorra Gabardina Premium – RICCHARY Publicidad Textil" src="img/gorra-gabardina-premium.webp" class="slot-photo"><div class="cimg-inner"><div class="cimg-icon"><svg width="18" height="18" fill="none" stroke="#bbb" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg></div><div class="cimg-lbl">gorra gabardina premiu</div></div></div></div>
       <div class="cinfo">
         <div class="ccat">Gorras</div>
@@ -394,6 +401,26 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
         </div>
       </div>
     </div>
+    <div class="c6 card rev in" data-cat="gorras">
+      <div class="cimg"><div class="img-slot" id="slot_g4"><img loading="lazy" decoding="async" width="900" height="658" alt="Gorra Gabardina / Algodón – RICCHARY Publicidad Textil" src="img/gorra-gabardina-algodon.webp" class="slot-photo"><div class="cimg-inner"><div class="cimg-icon"><svg width="18" height="18" fill="none" stroke="#bbb" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg></div><div class="cimg-lbl">gorra gabardina / algo</div></div></div></div>
+      <div class="cinfo">
+        <div class="ccat">Gorras</div>
+        <h3 class="cname">Gorra Gabardina / Algodón</h3>
+        <p class="cdesc"><strong class="csub">Unicolor</strong><br>Gorra clásica en gabardina o algodón unicolor. Ideal para producción en volumen.</p>
+        <div class="ctags"><span class="tag">Bordado incluido</span><span class="tag">Algodón</span><span class="tag">Unicolor</span></div>
+        <div class="calc" data-pid="g4">
+          <div class="calc-title">Precio por cantidad</div>
+          <div class="tiers" id="tiers_g4"><div class="tier hit" data-i="0"><div class="tier-q">6–11 u.</div><div class="tier-p">$3.50</div></div><div class="tier" data-i="1"><div class="tier-q">12–99 u.</div><div class="tier-p">$2.50</div></div><div class="tier" data-i="2"><div class="tier-q">100–999 u.</div><div class="tier-p">$2.00</div></div><div class="tier" data-i="3"><div class="tier-q">1000+ u.</div><div class="tier-p">$1.50</div></div></div>
+          <div class="qty-row">
+            <div class="qty-ctrl"><button class="qty-btn" onclick="qty('g4',-1)">−</button><input type="number" class="qty-in" id="qty_g4" value="6" min="6" max="9999" oninput="calc('g4')"><button class="qty-btn" onclick="qty('g4',1)">+</button></div>
+            <div class="calc-out"><div class="calc-unit"><strong id="unit_g4">$3.50</strong> c/u</div><div class="calc-total" id="total_g4">$21.00</div></div>
+          </div>
+          <button class="calc-wa" onclick="waCalc('g4','Gorra Gabardina / Algodón')"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.88 11.88 0 0012.05 0C5.44 0 .08 5.36.08 11.97c0 2.11.55 4.17 1.6 5.99L0 24l6.2-1.63a11.93 11.93 0 005.85 1.5h.01c6.6 0 11.97-5.36 11.97-11.97 0-3.19-1.24-6.19-3.51-8.42z"></path></svg> Pedir esta cantidad</button>
+          <a class="calc-gallery" href="https://photos.app.goo.gl/iEffL4K6X5SjKEkr5" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg> Ver trabajos reales →</a>
+        </div>
+      </div>
+    </div>
+
 
     <!-- CONFIGURADOR INTERACTIVO GORRA GABARDINA RICCHARY -->
     <div style="grid-column:span 12;background:#fff;border:2px solid var(--mag);border-radius:20px;overflow:hidden;margin-top:8px;" class="rev in" id="gorraConfig" data-cat="gorras">
@@ -10489,26 +10516,8 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
       <span><span style="display:block;font-size:9.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mag)">Nuevo</span><span style="font-family:'DM Serif Display',serif;font-size:20px">Catálogo de gorras: Premium, malla simple y gabardina combinada</span></span>
       <span style="background:var(--mag);color:#fff;font-weight:700;font-size:13px;padding:10px 18px;border-radius:999px">Ver gorras →</span>
     </a>
-    <div class="c4 card rev in" data-cat="gorras">
-      <div class="cimg"><div class="img-slot" id="slot_g4"><img loading="lazy" decoding="async" width="900" height="658" alt="Gorra Gabardina / Algodón – RICCHARY Publicidad Textil" src="img/gorra-gabardina-algodon.webp" class="slot-photo"><div class="cimg-inner"><div class="cimg-icon"><svg width="18" height="18" fill="none" stroke="#bbb" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg></div><div class="cimg-lbl">gorra gabardina / algo</div></div></div></div>
-      <div class="cinfo">
-        <div class="ccat">Gorras</div>
-        <h3 class="cname">Gorra Gabardina / Algodón</h3>
-        <p class="cdesc"><strong class="csub">Unicolor</strong><br>Gorra clásica en gabardina o algodón unicolor. Ideal para producción en volumen.</p>
-        <div class="ctags"><span class="tag">Bordado incluido</span><span class="tag">Algodón</span><span class="tag">Unicolor</span></div>
-        <div class="calc" data-pid="g4">
-          <div class="calc-title">Precio por cantidad</div>
-          <div class="tiers" id="tiers_g4"><div class="tier hit" data-i="0"><div class="tier-q">6–11 u.</div><div class="tier-p">$3.50</div></div><div class="tier" data-i="1"><div class="tier-q">12–99 u.</div><div class="tier-p">$2.50</div></div><div class="tier" data-i="2"><div class="tier-q">100–999 u.</div><div class="tier-p">$2.00</div></div><div class="tier" data-i="3"><div class="tier-q">1000+ u.</div><div class="tier-p">$1.50</div></div></div>
-          <div class="qty-row">
-            <div class="qty-ctrl"><button class="qty-btn" onclick="qty('g4',-1)">−</button><input type="number" class="qty-in" id="qty_g4" value="6" min="6" max="9999" oninput="calc('g4')"><button class="qty-btn" onclick="qty('g4',1)">+</button></div>
-            <div class="calc-out"><div class="calc-unit"><strong id="unit_g4">$3.50</strong> c/u</div><div class="calc-total" id="total_g4">$21.00</div></div>
-          </div>
-          <button class="calc-wa" onclick="waCalc('g4','Gorra Gabardina / Algodón')"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.88 11.88 0 0012.05 0C5.44 0 .08 5.36.08 11.97c0 2.11.55 4.17 1.6 5.99L0 24l6.2-1.63a11.93 11.93 0 005.85 1.5h.01c6.6 0 11.97-5.36 11.97-11.97 0-3.19-1.24-6.19-3.51-8.42z"></path></svg> Pedir esta cantidad</button>
-          <a class="calc-gallery" href="https://photos.app.goo.gl/iEffL4K6X5SjKEkr5" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg> Ver trabajos reales →</a>
-        </div>
-      </div>
-    </div>
-    <div class="c4 card rev in" data-cat="camisetas" id="camisetas">
+    <div class="cat-head rev in" data-cat="camisetas" id="camisetas" style="background:repeating-linear-gradient(135deg,rgba(255,255,255,.08) 0 18px,transparent 18px 36px),linear-gradient(120deg,#00A896,#2BD4BD);color:#fff"><div><b>CAMISETAS Y POLOS</b><span style="background:#fff;color:#14213d">CORPORATIVOS</span></div><p>Uniformes con tu logo bordado.</p></div>
+    <div class="c4 card rev in" data-cat="camisetas">
       <div class="cimg"><div class="img-slot" id="slot_c1"><img loading="lazy" decoding="async" width="900" height="900" alt="Camiseta Algodón Jersey – RICCHARY Publicidad Textil" src="img/camiseta-algodon-jersey.webp" class="slot-photo"><div class="cimg-inner"><div class="cimg-icon"><svg width="18" height="18" fill="none" stroke="#bbb" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg></div><div class="cimg-lbl">camiseta algodón jerse</div></div></div></div>
       <div class="cinfo">
         <div class="ccat">Polos &amp; Camisetas</div>
@@ -10624,7 +10633,8 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
         </div>
       </div>
     </div>
-    <div class="c8 card rev in" data-cat="chaquetas" id="chaquetas">
+    <div class="cat-head rev in" data-cat="chaquetas" id="chaquetas" style="background:repeating-linear-gradient(135deg,rgba(255,255,255,.08) 0 18px,transparent 18px 36px),linear-gradient(120deg,#14213d,#3a4a8a);color:#fff"><div><b>CHAQUETAS</b><span style="background:#fff;color:#14213d">PROMO Y UNIVERSITARIAS</span></div><p>Para tu promoción, curso o empresa.</p></div>
+    <div class="c8 card rev in" data-cat="chaquetas">
       <div class="cimg"><div class="img-slot" id="slot_j1"><img loading="lazy" decoding="async" width="900" height="296" alt="Chaqueta Promo Estándar – RICCHARY Publicidad Textil" src="img/chaqueta-promo-estandar.webp" class="slot-photo"><div class="cimg-inner"><div class="cimg-icon"><svg width="18" height="18" fill="none" stroke="#bbb" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg></div><div class="cimg-lbl">chaqueta promo estánda</div></div></div><span class="bdg bdg-teal">⭐ Producto estrella</span></div>
       <div class="cinfo">
         <div class="ccat">Chaquetas Universitarias</div>
@@ -11326,7 +11336,8 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
         </div>
       </div>
     </div>
-    <div class="c4 card rev in" data-cat="chalecos" id="chalecos">
+    <div class="cat-head rev in" data-cat="chalecos" id="chalecos" style="background:repeating-linear-gradient(135deg,rgba(255,255,255,.08) 0 18px,transparent 18px 36px),linear-gradient(120deg,#7B2D8B,#A65BC0);color:#fff"><div><b>CHALECOS Y CHOMPAS</b><span style="background:#fff;color:#14213d">CLIMA FRÍO</span></div><p>Abrigo con tu marca.</p></div>
+    <div class="c4 card rev in" data-cat="chalecos">
       <div class="cimg"><div class="img-slot" id="slot_v1"><img loading="lazy" decoding="async" width="900" height="296" alt="Chaleco Liviano Económico – RICCHARY Publicidad Textil" src="img/chaleco-liviano-economico.webp" class="slot-photo"><div class="cimg-inner" style="display: none;"><div class="cimg-icon"><svg width="18" height="18" fill="none" stroke="#bbb" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg></div><div class="cimg-lbl">chaleco liviano económ</div></div></div></div>
       <div class="cinfo">
         <div class="ccat">Chalecos &amp; Chompas</div>
@@ -11398,7 +11409,8 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
         </div>
       </div>
     </div>
-    <div class="c6 card rev in" data-cat="sportbags" id="sportbags">
+    <div class="cat-head rev in" data-cat="sportbags" id="sportbags" style="background:repeating-linear-gradient(135deg,rgba(255,255,255,.08) 0 18px,transparent 18px 36px),linear-gradient(120deg,#E8A317,#FFC93C);color:#14213d"><div><b>SPORTBAGS</b><span style="background:#14213d;color:#fff">PUBLICITARIOS</span></div><p>Ideales para eventos y entregas masivas.</p></div>
+    <div class="c6 card rev in" data-cat="sportbags">
       <div class="cimg"><div class="img-slot" id="slot_sb1"><img loading="lazy" decoding="async" width="900" height="620" alt="Sportbag Poliéster – RICCHARY Publicidad Textil" src="img/sportbag-poliester.webp" class="slot-photo"><div class="cimg-inner" style="display: none;"><div class="cimg-icon"><svg width="18" height="18" fill="none" stroke="#bbb" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg></div><div class="cimg-lbl">sportbag poliéster</div></div></div><span class="bdg bdg-pur">🆕 Nuevo</span></div>
       <div class="cinfo">
         <div class="ccat">Sportbags</div>
