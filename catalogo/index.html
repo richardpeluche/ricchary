@@ -86,6 +86,16 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;height:60px;display:flex;ali
 .pill:hover{border-color:var(--teal);color:var(--teal)}.pill.on{border-color:var(--mag);color:var(--mag);background:rgba(232,23,122,.05)}
 
 .pgrid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--g)}
+.may-banner{grid-column:span 12;display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding:22px 26px;border-radius:20px;margin-top:10px;background:repeating-linear-gradient(135deg,rgba(255,255,255,.08) 0 18px,transparent 18px 36px),linear-gradient(120deg,#FF6B4A,#FFA53D 60%,#FFC93C);color:#14213d}
+.may-banner b{display:block;font-size:clamp(30px,5vw,46px);font-weight:900;letter-spacing:-.02em;line-height:1}
+.may-banner span{display:inline-block;margin-top:6px;background:#14213d;color:#fff;font-weight:800;font-size:13px;letter-spacing:.08em;padding:5px 14px;border-radius:980px}
+.may-banner p{flex:1 1 240px;font-size:15px;font-weight:600;margin:0;color:#2a1a0a}
+.may-head{aspect-ratio:16/7;display:flex;align-items:center;justify-content:center;border-radius:16px 16px 0 0;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.12) 0 16px,transparent 16px 32px)!important}
+.may-head span{color:#fff;font-weight:900;font-size:22px;letter-spacing:.04em;text-align:center;padding:0 12px}
+.pers{margin:10px 0 4px;display:grid;gap:6px}
+.pers label{display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;padding:7px 10px;border:1px solid var(--brd);border-radius:10px}
+.pers label:has(input:checked){border-color:var(--mag);background:rgba(232,23,122,.05)}
+.pers b{margin-left:auto}
 .c7{grid-column:span 7}.c5{grid-column:span 5}.c4{grid-column:span 4}.c6{grid-column:span 6}.c8{grid-column:span 8}
 @media(max-width:1024px){.c7,.c5,.c8{grid-column:span 12}.c4{grid-column:span 6}}
 @media(max-width:640px){.c4,.c6{grid-column:span 12}}
@@ -10550,6 +10560,67 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
         </div>
       </div>
     </div>
+    <div class="may-banner rev in" data-cat="camisetas" id="por-mayor">
+      <div><b>CAMISETAS</b><span>AL POR MAYOR</span></div>
+      <p>Para revendedores, eventos y pedidos grandes. Precios desde 20 y 50 unidades.</p>
+    </div>
+    <div class="c4 card rev in" data-cat="camisetas">
+      <div class="may-head" style="background:#E85D5D"><span>KIANA BLANCA</span></div>
+      <div class="cinfo">
+        <div class="ccat">Camisetas al por mayor</div>
+        <h3 class="cname">Camiseta Kiana blanca</h3>
+        <p class="cdesc"><strong class="csub">Tela Kiana o deportiva blanca</strong><br>Camiseta en blanco lista para personalizar. Personalización aparte.</p>
+        <div class="ctags"><span class="tag">Kiana</span><span class="tag">Deportiva</span><span class="tag">Blanca</span></div>
+        <div class="calc" data-pid="m1">
+          <div class="calc-title">Precio por cantidad</div>
+          <div class="tiers" id="tiers_m1"></div>
+          <div class="pers" id="pers_m1"><div class="calc-title">Personalización</div><label><input type="radio" name="pers_m1" value="0" checked onchange="setPers('m1',0)"> Sin logo</label><label><input type="radio" name="pers_m1" value="0.5" onchange="setPers('m1',0.5)"> Logo en pecho 10 cm <b>+$0.50</b></label><label><input type="radio" name="pers_m1" value="0.8" onchange="setPers('m1',0.8)"> Logo grande <b>+$0.80</b></label></div>
+          <div class="qty-row">
+            <div class="qty-ctrl"><button class="qty-btn" onclick="qty('m1',-1)">−</button><input type="number" class="qty-in" id="qty_m1" value="50" min="50" max="99999" oninput="calc('m1')"><button class="qty-btn" onclick="qty('m1',1)">+</button></div>
+            <div class="calc-out"><div class="calc-unit"><strong id="unit_m1">—</strong> c/u</div><div class="calc-total" id="total_m1">—</div></div>
+          </div>
+          <button class="calc-wa" onclick="waCalc('m1','Camiseta Kiana blanca (al por mayor)')"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.88 11.88 0 0012.05 0C5.44 0 .08 5.36.08 11.97c0 2.11.55 4.17 1.6 5.99L0 24l6.2-1.63a11.93 11.93 0 005.85 1.5h.01c6.6 0 11.97-5.36 11.97-11.97 0-3.19-1.24-6.19-3.51-8.42z"></path></svg> Pedir esta cantidad</button>
+        </div>
+      </div>
+    </div>
+    <div class="c4 card rev in" data-cat="camisetas">
+      <div class="may-head" style="background:#7C4DDB"><span>KIANA SUBLIMADA</span></div>
+      <div class="cinfo">
+        <div class="ccat">Camisetas al por mayor</div>
+        <h3 class="cname">Camiseta Kiana full color</h3>
+        <p class="cdesc"><strong class="csub">Sublimado a todo color</strong><br>Diseño completo sublimado en toda la prenda. Ya incluye personalización.</p>
+        <div class="ctags"><span class="tag">Sublimado</span><span class="tag">Full color</span><span class="tag">Personalización incluida</span></div>
+        <div class="calc" data-pid="m2">
+          <div class="calc-title">Precio por cantidad</div>
+          <div class="tiers" id="tiers_m2"></div>
+          
+          <div class="qty-row">
+            <div class="qty-ctrl"><button class="qty-btn" onclick="qty('m2',-1)">−</button><input type="number" class="qty-in" id="qty_m2" value="20" min="20" max="99999" oninput="calc('m2')"><button class="qty-btn" onclick="qty('m2',1)">+</button></div>
+            <div class="calc-out"><div class="calc-unit"><strong id="unit_m2">—</strong> c/u</div><div class="calc-total" id="total_m2">—</div></div>
+          </div>
+          <button class="calc-wa" onclick="waCalc('m2','Camiseta Kiana full color (al por mayor)')"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.88 11.88 0 0012.05 0C5.44 0 .08 5.36.08 11.97c0 2.11.55 4.17 1.6 5.99L0 24l6.2-1.63a11.93 11.93 0 005.85 1.5h.01c6.6 0 11.97-5.36 11.97-11.97 0-3.19-1.24-6.19-3.51-8.42z"></path></svg> Pedir esta cantidad</button>
+        </div>
+      </div>
+    </div>
+    <div class="c4 card rev in" data-cat="camisetas">
+      <div class="cimg"><div class="img-slot"><img loading="lazy" decoding="async" width="900" height="900" alt="Camiseta Jersey o algodón – RICCHARY" src="img/camiseta-algodon-jersey.webp" class="slot-photo"></div><span class="bdg" style="background:#1FAE93;color:#fff">Al por mayor</span></div>
+      <div class="cinfo">
+        <div class="ccat">Camisetas al por mayor</div>
+        <h3 class="cname">Camiseta Jersey o algodón</h3>
+        <p class="cdesc"><strong class="csub">Jersey o algodón al por mayor</strong><br>Precio mayorista desde 50 unidades. Personalización aparte.</p>
+        <div class="ctags"><span class="tag">Algodón</span><span class="tag">Jersey</span><span class="tag">Mayorista</span></div>
+        <div class="calc" data-pid="m3">
+          <div class="calc-title">Precio por cantidad</div>
+          <div class="tiers" id="tiers_m3"></div>
+          <div class="pers" id="pers_m3"><div class="calc-title">Personalización</div><label><input type="radio" name="pers_m3" value="0" checked onchange="setPers('m3',0)"> Sin logo</label><label><input type="radio" name="pers_m3" value="0.5" onchange="setPers('m3',0.5)"> Logo en pecho 10 cm <b>+$0.50</b></label><label><input type="radio" name="pers_m3" value="0.8" onchange="setPers('m3',0.8)"> Logo grande <b>+$0.80</b></label></div>
+          <div class="qty-row">
+            <div class="qty-ctrl"><button class="qty-btn" onclick="qty('m3',-1)">−</button><input type="number" class="qty-in" id="qty_m3" value="50" min="50" max="99999" oninput="calc('m3')"><button class="qty-btn" onclick="qty('m3',1)">+</button></div>
+            <div class="calc-out"><div class="calc-unit"><strong id="unit_m3">—</strong> c/u</div><div class="calc-total" id="total_m3">—</div></div>
+          </div>
+          <button class="calc-wa" onclick="waCalc('m3','Camiseta Jersey o algodón (al por mayor)')"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.88 11.88 0 0012.05 0C5.44 0 .08 5.36.08 11.97c0 2.11.55 4.17 1.6 5.99L0 24l6.2-1.63a11.93 11.93 0 005.85 1.5h.01c6.6 0 11.97-5.36 11.97-11.97 0-3.19-1.24-6.19-3.51-8.42z"></path></svg> Pedir esta cantidad</button>
+        </div>
+      </div>
+    </div>
     <div class="c8 card rev in" data-cat="chaquetas" id="chaquetas">
       <div class="cimg"><div class="img-slot" id="slot_j1"><img loading="lazy" decoding="async" width="900" height="296" alt="Chaqueta Promo Estándar – RICCHARY Publicidad Textil" src="img/chaqueta-promo-estandar.webp" class="slot-photo"><div class="cimg-inner"><div class="cimg-icon"><svg width="18" height="18" fill="none" stroke="#bbb" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg></div><div class="cimg-lbl">chaqueta promo estánda</div></div></div><span class="bdg bdg-teal">⭐ Producto estrella</span></div>
       <div class="cinfo">
@@ -11460,8 +11531,14 @@ const PRICES={  g1:[[6,3.50],[12,2.00],[100,1.70],[1000,1.30]],
   v3:[[6,8.00],[12,7.00]],
   ch1:[[6,15.00],[12,13.00]],
   sb1:[[50,1.50],[100,1.25]],
-  sb2:[[50,1.25],[100,1.10]]
+  sb2:[[50,1.25],[100,1.10]],
+  m1:[[50,2.50],[500,1.80]],
+  m2:[[20,7.00],[500,5.00]],
+  m3:[[50,6.50],[100,5.75],[501,5.25]]
 };
+const PERS={};
+function setPers(pid,v){PERS[pid]=v;calc(pid)}
+function persLine(pid){var v=PERS[pid]||0;if(!(pid in PERS)&&!document.getElementById('pers_'+pid))return '';return v===0.5?'\nPersonalizaci\u00F3n: logo en pecho 10 cm (+$0.50 c/u)':v===0.8?'\nPersonalizaci\u00F3n: logo grande (+$0.80 c/u)':(document.getElementById('pers_'+pid)?'\nSin personalizaci\u00F3n':'')}
 
 const FREE={j1:30,j2:40,j3:40,j4:40,j5:40};
 const SRC=new URLSearchParams(location.search).get('utm_source')||'catalogo';
@@ -11470,7 +11547,7 @@ function giftFor(pid,q){return FREE[pid]?Math.floor(q/FREE[pid]):0}
 function giftLine(pid,q){var g=giftFor(pid,q);return g>0?'\n\uD83C\uDF81 Incluye '+g+' de regalo (recibes '+(q+g)+')':''}
 function refLine(){return '\n\n[ref: '+SRC+']'}
 
-const CONTACT={g2:1,g3:1,j1:1,j3:1,j4:1,j5:1,v1:1,v2:1,v3:1,ch1:1};
+const CONTACT={m1:1,g2:1,g3:1,j1:1,j3:1,j4:1,j5:1,v1:1,v2:1,v3:1,ch1:1};
 
 const NUM_WA='593988928651';
 
@@ -11479,7 +11556,7 @@ function priceFor(pid,q){
   if(q<t[0][0]) return null;
   let p=t[0][1];
   for(const[m,v]of t) if(q>=m)p=v;
-  return p;
+  return p+(PERS[pid]||0);
 }
 function tierIdx(pid,q){const t=PRICES[pid];let i=0;t.forEach(([m],j)=>{if(q>=m)i=j});return i}
 
@@ -11536,7 +11613,7 @@ function waCalc(pid,name){
   }
   const total=(u*q).toFixed(2);
   const m=encodeURIComponent('Hola RICCHARY \uD83D\uDC4B Quiero pedir: *'+name+'*\nCantidad: '+q+' unidades\nPrecio ref.: $'+u.toFixed(2)+' c/u \u2014 Total: $'+total
-    + giftLine(pid,q)
+    + persLine(pid) + giftLine(pid,q)
     + '\n\u00BFMe confirmas disponibilidad?' + refLine());
   window.open('https://wa.me/'+NUM_WA+'?text='+m);
 }
