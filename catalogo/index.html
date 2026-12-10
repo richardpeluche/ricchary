@@ -128,8 +128,78 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;height:60px;display:flex;ali
 .card[data-cat=gorras] .ccat{color:var(--mag)}.card[data-cat=camisetas] .ccat{color:#B39B0E}
 .card[data-cat=chaquetas] .ccat{color:var(--teal)}.card[data-cat=chalecos] .ccat{color:var(--ora)}
 .cname{font-family:'DM Serif Display',serif;font-size:clamp(17px,2vw,21px);line-height:1.2;margin-bottom:6px}
-.csub{display:block;font-size:11px;color:var(--ink);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
-.cdesc{font-size:12.5px;color:var(--mt);line-height:1.6;margin-bottom:12px}
+.csub{display:block;font-size:12.5px;color:var(--ink);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
+.cdesc{font-size:14.5px;color:var(--mt);line-height:1.6;margin-bottom:12px}
+/* digitalización */
+.digi-sec{--bg2:#f5f5f7;--ink:#1d1d1f;--ink2:#6e6e73;--brand:#1565C0;--brand-d:#0d47a1;--line:#d2d2d7;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:inherit;font-weight:600;border:0;border-radius:980px;cursor:pointer;text-decoration:none;transition:background .2s,transform .2s}
+.btn-primary{background:var(--brand);color:#fff;padding:13px 26px;font-size:17px}
+.btn-primary:hover{background:var(--brand-d)}
+.side{background:var(--bg2);border-radius:28px;padding:32px;display:flex;flex-direction:column}
+.side-head{height:96px;display:flex;align-items:center;margin-bottom:18px}
+.maker-logo{width:100%;max-width:380px;height:auto}
+.dev-ic{width:72px;height:72px;flex:none}
+.side h3{font-size:24px;font-weight:700;letter-spacing:-.025em;line-height:1.15}
+.side .sub{font-size:16px;color:var(--ink2);margin-top:6px;line-height:1.45}
+.prods{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+.prod{background:#fff;border-radius:20px;padding:14px 12px 12px;text-decoration:none;color:var(--ink);text-align:center;transition:transform .2s}
+.prod:hover,.app:hover{transform:translateY(-2px)}
+.prod img{width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.prod span{display:block;margin-top:8px;font-size:14px;font-weight:600}
+.apps{display:grid;gap:12px;margin-top:22px}
+.app{display:flex;align-items:center;gap:14px;background:#fff;border-radius:20px;padding:14px 16px;text-decoration:none;color:var(--ink);transition:transform .2s}
+.app img{width:56px;height:56px;border-radius:14px;flex:none}
+.app b{display:block;font-size:16px;letter-spacing:-.01em}
+.app span{display:block;font-size:14px;color:var(--ink2);line-height:1.35;margin-top:2px}
+.side .btn{margin-top:auto;align-self:flex-start}
+.digi-ic{width:84px;height:84px;flex:none}
+.digi-ic .gear{transform-origin:40px 44px;animation:gira 9s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.digi-ic .gear{animation:none}}
+.digi-sec{padding:44px 20px 52px;background:linear-gradient(180deg,rgba(8,14,30,.62),rgba(10,25,60,.84)),url(/img-digi-bg.webp) center/cover no-repeat;color:#fff}
+.digi-sec .side.digi{max-width:1040px;margin:0 auto;background:transparent;padding:0}
+.digi-sec .side.digi h3{color:#fff;font-size:clamp(26px,3.4vw,36px)}
+.digi-sec .side.digi .sub{color:rgba(255,255,255,.82)}
+.digi-sec .side.digi .mini-t{color:rgba(255,255,255,.75)}
+.digi-sec .serv,.digi-sec .apps.mini .app{background:rgba(255,255,255,.94);color:var(--ink)}
+.digi-sec .digi-ic rect:first-child{fill:#1565C0}
+.digi-sec .btn{background:#FFC93C;color:#1a1a1a}
+@media (min-width:900px){.side.digi .servs{grid-template-columns:repeat(4,1fr)}.side.digi .apps.mini{grid-template-columns:repeat(5,1fr)}}
+.duo.solo{grid-template-columns:1fr;max-width:560px}
+.servs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.serv{background:#fff;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.serv svg{width:36px;height:36px;flex:none}
+.serv b{font-size:15px;line-height:1.25;letter-spacing:-.01em}
+.serv span{font-size:13px;color:var(--ink2);line-height:1.35}
+.side .mini-t{margin-top:22px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.apps.mini{margin-top:10px;grid-template-columns:repeat(3,1fr);gap:8px}
+.apps.mini .app{flex-direction:column;text-align:center;padding:12px 8px;gap:8px}
+.apps.mini .app img{width:46px;height:46px;border-radius:12px}
+.apps.mini .app b{font-size:12.5px;line-height:1.25}
+.apps.mini .app span{display:none}
+.apps.mini .app{position:relative}
+.apps.mini .app:has(i.dev){padding-top:24px}
+.apps.mini .app i.dev{position:absolute;top:6px;left:50%;transform:translateX(-50%);font-style:normal;font-size:9px;font-weight:800;letter-spacing:.04em;background:#FFC93C;color:#1a1a1a;border-radius:5px;padding:2px 5px}
+.apps.mini .app svg.bot{width:46px;height:46px;border-radius:12px;flex:none}
+.side .btn-wrap{margin-top:24px;display:flex}
+.digi-ic{width:84px;height:84px;flex:none}
+.digi-ic .gear{transform-origin:40px 44px;animation:gira 9s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.digi-ic .gear{animation:none}}
+.digi-sec{padding:44px 20px 52px;background:linear-gradient(180deg,rgba(8,14,30,.62),rgba(10,25,60,.84)),url(/img-digi-bg.webp) center/cover no-repeat;color:#fff}
+.digi-sec .side.digi{max-width:1040px;margin:0 auto;background:transparent;padding:0}
+.digi-sec .side.digi h3{color:#fff;font-size:clamp(26px,3.4vw,36px)}
+.digi-sec .side.digi .sub{color:rgba(255,255,255,.82)}
+.digi-sec .side.digi .mini-t{color:rgba(255,255,255,.75)}
+.digi-sec .serv,.digi-sec .apps.mini .app{background:rgba(255,255,255,.94);color:var(--ink)}
+.digi-sec .digi-ic rect:first-child{fill:#1565C0}
+.digi-sec .btn{background:#FFC93C;color:#1a1a1a}
+@media (min-width:900px){.side.digi .servs{grid-template-columns:repeat(4,1fr)}.side.digi .apps.mini{grid-template-columns:repeat(5,1fr)}}
+.servs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.serv{background:#fff;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.serv svg{width:36px;height:36px;flex:none}
+.serv b{font-size:15px;line-height:1.25;letter-spacing:-.01em}
+.serv span{font-size:13px;color:var(--ink2);line-height:1.35}
 .ctags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
 .tag{font-size:10.5px;font-weight:600;padding:3px 9px;border-radius:6px;background:var(--surf);color:var(--mt);border:1px solid var(--brd)}
 .card[data-cat=gorras] .tag:first-child{background:rgba(232,23,122,.06);color:var(--mag);border-color:rgba(232,23,122,.2)}
@@ -341,6 +411,31 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
 </section>
 <div class="stripe"><div class="s1"></div><div class="s2"></div><div class="s3"></div><div class="s4"></div><div class="s5"></div></div>
 
+<section class="digi-sec" id="digitalizacion">
+  <div class="wrap">
+      <div class="side digi">
+        <div class="side-head"><svg class="digi-ic" viewBox="0 0 84 84" aria-hidden="true"><rect width="84" height="84" rx="20" fill="#1565C0"/>
+<g class="gear"><path fill="#fff" d="M37 20h6l1.2 5.2a19 19 0 0 1 4.6 1.9l4.5-2.8 4.2 4.2-2.8 4.5a19 19 0 0 1 1.9 4.6L61.8 38.8v6l-5.2 1.2a19 19 0 0 1-1.9 4.6l2.8 4.5-4.2 4.2-4.5-2.8a19 19 0 0 1-4.6 1.9L43 63.6h-6l-1.2-5.2a19 19 0 0 1-4.6-1.9l-4.5 2.8-4.2-4.2 2.8-4.5a19 19 0 0 1-1.9-4.6L18.2 44.8v-6l5.2-1.2a19 19 0 0 1 1.9-4.6l-2.8-4.5 4.2-4.2 4.5 2.8a19 19 0 0 1 4.6-1.9z"/><circle cx="40" cy="41.8" r="9" fill="#1565C0"/></g>
+<rect x="50" y="50" width="26" height="22" rx="4" fill="#FFC93C" stroke="#1565C0" stroke-width="2.5"/><path d="M56 57h6M56 62h12M56 67h9" stroke="#1565C0" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="72" cy="14" r="3" fill="#2BE3A0"/><circle cx="12" cy="72" r="3" fill="#2BE3A0"/><path d="M72 17v8h-8M12 69v-7h7" fill="none" stroke="#2BE3A0" stroke-width="2"/></svg></div>
+        <h3>Digitalización y automatización de tu empresa</h3>
+        <p class="sub">Llevamos tu negocio de lo manual a lo digital.</p>
+        <div class="servs"><div class="serv"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#1565C0"/><rect x="8" y="10" width="20" height="16" rx="2.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 15h20M12 12.5h.01M15 12.5h.01" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Páginas web</b><span>Tu empresa visible en Google.</span></div><div class="serv"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#E8177A"/><path d="M10 9h16v18H10zM14 14h8M14 18h8M14 22h5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Catálogo de productos</b><span>Interactivo, con precios y pedido por WhatsApp.</span></div><div class="serv"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#00A896"/><rect x="12" y="7" width="12" height="22" rx="2.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5 25h3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Apps a tu medida</b><span>Automatiza lo que haces a mano.</span></div><div class="serv"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#7B2D8B"/><circle cx="12" cy="18" r="3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="11" r="3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="25" r="3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14.6 16.5l6.8-4M14.6 19.5l6.8 4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Tu negocio en redes</b><span>Contenido y anuncios que atraen clientes.</span></div></div>
+        <p class="mini-t">Apps creadas por nosotros</p>
+        <div class="apps mini">
+          <a class="app" href="https://ricchary.com/#app"><img src="/img-app-ricchary.webp" alt="Ícono de la app RICCHARY Sistema de Gestión Comercial" width="160" height="160" loading="lazy"><div><b>Gestión Comercial</b><span>Cotiza, cobra y factura al SRI.</span></div></a>
+          <a class="app" href="https://ricchary.com/fichas/" rel="noopener"><img src="/img-app-fichas.webp" alt="Ícono de la app Fichas de Producción" width="160" height="160" loading="lazy"><div><b>Fichas de Producción</b><span>Fichas técnicas y guías para el taller.</span></div></a>
+          <a class="app" href="https://ricchary.com/kulqui/" rel="noopener"><img src="/img-app-kulqui.webp" alt="Ícono de la app Kulqui+" width="160" height="160" loading="lazy"><div><b>Kulqui+</b><span>Préstamos, reuniones y reportes de cajas comunales.</span></div></a>
+          <a class="app" href="https://ricchary.com/flash/" rel="noopener"><i class="dev">PRONTO</i><img src="/img-app-flash.webp" alt="Ícono de la app Flash Gestión" width="160" height="160" loading="lazy"><div><b>Flash Gestión</b><span>Ventas y comisiones.</span></div></a>
+          <div class="app"><i class="dev">PRONTO</i><svg class="bot" viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="12" fill="#25D366"/><path d="M23 10a13 13 0 0 0-11.2 19.6L10 36l6.6-1.7A13 13 0 1 0 23 10z" fill="#fff"/><rect x="15.5" y="17.5" width="15" height="11" rx="3.5" fill="#25D366"/><circle cx="20" cy="23" r="1.8" fill="#fff"/><circle cx="26" cy="23" r="1.8" fill="#fff"/><path d="M23 17.5v-3" stroke="#25D366" stroke-width="2" stroke-linecap="round"/><circle cx="23" cy="13.6" r="1.6" fill="#25D366"/></svg><div><b>CRM y bot de WhatsApp</b><span>Atención automática.</span></div></div>
+        </div>
+        <div class="btn-wrap"><a class="btn btn-primary js-wa" data-pos="apps" href="https://wa.me/593988928651?text=Hola%2C%20quiero%20digitalizar%20mi%20negocio" rel="noopener">Cuéntanos tu idea</a></div>
+      </div>
+  </div>
+</section>
+
+<div class="stripe"><div class="s1"></div><div class="s2"></div><div class="s3"></div><div class="s4"></div><div class="s5"></div></div>
+
 <section class="sec" id="catalogo">
   <div class="shd rev in"><div class="sey ey-m">Catálogo 2027</div><h2 class="st em-m">Prendas para tu<br><em>identidad corporativa</em></h2><p class="ssub">Elige la cantidad y mira el precio al instante. Logo frontal bordado incluido en todos los productos.</p></div>
   <div class="pills rev in"><button class="pill on" data-f="all">Todos</button><button class="pill" data-f="gorras">Gorras</button><button class="pill" data-f="camisetas">Polos &amp; Camisetas</button><button class="pill" data-f="chaquetas">Chaquetas Promo</button><button class="pill" data-f="chalecos">Chalecos &amp; Chompas</button><button class="pill" data-f="sportbags">Sportbags</button></div>
@@ -366,7 +461,7 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
       </div>
     </div>
     <div class="c5 card rev in" data-cat="gorras">
-      <div class="cimg"><div class="img-slot" id="slot_g2"><img loading="lazy" decoding="async" width="900" height="296" alt="Gorra Malla Premium – RICCHARY Publicidad Textil" src="img/gorra-malla-premium.webp" class="slot-photo"><div class="cimg-inner"><div class="cimg-icon"><svg width="18" height="18" fill="none" stroke="#bbb" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg></div><div class="cimg-lbl">gorra malla premium</div></div></div></div>
+      <div class="cimg"><div class="img-slot" id="slot_g2"><img loading="lazy" decoding="async" width="900" height="882" alt="Gorra Malla Premium – RICCHARY Publicidad Textil" src="img/gorra-malla-premium.webp" class="slot-photo"><div class="cimg-inner"><div class="cimg-icon"><svg width="18" height="18" fill="none" stroke="#bbb" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg></div><div class="cimg-lbl">gorra malla premium</div></div></div></div>
       <div class="cinfo">
         <div class="ccat">Gorras</div>
         <h3 class="cname">Gorra Malla Premium</h3>
@@ -10577,7 +10672,7 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
       <p>Para revendedores, eventos y pedidos grandes. Precios desde 20 y 50 unidades.</p>
     </div>
     <div class="c6 card rev in" data-cat="camisetas">
-      <div class="may-head" style="background:#E85D5D"><span>KIANA BLANCA</span></div>
+      <div class="cimg"><div class="img-slot"><img loading="lazy" decoding="async" width="644" height="556" alt="Camiseta Kiana blanca con logo en pecho – RICCHARY" src="img/camiseta-kiana-blanca.webp" class="slot-photo"></div><span class="bdg" style="background:#E85D5D;color:#fff">Imagen referencial</span></div>
       <div class="cinfo">
         <div class="ccat">Camisetas al por mayor</div>
         <h3 class="cname">Camiseta Kiana blanca</h3>
@@ -10615,7 +10710,7 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
       </div>
     </div>
     <div class="c6 card rev in" data-cat="camisetas">
-      <div class="may-head" style="background:#7C4DDB"><span>KIANA SUBLIMADA</span></div>
+      <div class="cimg"><div class="img-slot"><img loading="lazy" decoding="async" width="900" height="656" alt="Camiseta Kiana full color sublimada – RICCHARY" src="img/camiseta-kiana-sublimada.webp" class="slot-photo"></div><span class="bdg" style="background:#7C4DDB;color:#fff">Full color</span></div>
       <div class="cinfo">
         <div class="ccat">Camisetas al por mayor</div>
         <h3 class="cname">Camiseta Kiana full color</h3>
