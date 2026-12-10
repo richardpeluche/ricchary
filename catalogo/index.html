@@ -381,7 +381,7 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
     </div>
 
     <!-- CONFIGURADOR INTERACTIVO GORRA GABARDINA RICCHARY -->
-    <div style="grid-column:span 12;background:#fff;border:2px solid var(--mag);border-radius:20px;overflow:hidden;margin-top:8px;" class="rev in" id="gorraConfig">
+    <div style="grid-column:span 12;background:#fff;border:2px solid var(--mag);border-radius:20px;overflow:hidden;margin-top:8px;" class="rev in" id="gorraConfig" data-cat="gorras">
       <div style="padding:16px 24px;border-bottom:1px solid var(--brd)">
         <div style="font-size:9.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mag)">Configurador interactivo</div>
         <div style="font-family:'DM Serif Display',serif;font-size:20px;line-height:1.2">Diseña tu <em style="color:var(--mag)">gorra gabardina</em></div>
@@ -10569,7 +10569,7 @@ footer{border-top:1px solid var(--brd);padding:30px clamp(16px,4vw,56px);display
 
     
     <!-- CONFIGURADOR INTERACTIVO CHAQUETA RICCHARY -->
-    <div style="grid-column:span 12;background:#fff;border:2px solid var(--teal);border-radius:20px;overflow:hidden;margin-top:8px;" class="rev in">
+    <div style="grid-column:span 12;background:#fff;border:2px solid var(--teal);border-radius:20px;overflow:hidden;margin-top:8px;" class="rev in" data-cat="chaquetas">
 
       <div style="padding:16px 24px;border-bottom:1px solid var(--brd);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
         <div>
@@ -11560,7 +11560,7 @@ Object.keys(PRICES).forEach(pid=>{renderTiers(pid);calc(pid)});
 document.querySelectorAll('.pill').forEach(p=>{p.addEventListener('click',()=>{
   document.querySelectorAll('.pill').forEach(x=>x.classList.remove('on'));p.classList.add('on');
   const f=p.dataset.f;
-  document.querySelectorAll('#productGrid .card').forEach(c=>{c.style.display=(f==='all'||c.dataset.cat===f)?'':'none'});
+  document.querySelectorAll('#productGrid > [data-cat]').forEach(c=>{c.style.display=(f==='all'||c.dataset.cat===f)?'':'none'});
 })});
 
 let currentSlot=null;
