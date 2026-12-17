@@ -401,6 +401,22 @@ a.rec-c:hover{transform:translateY(-4px)}
 .rec-c.soon{background:rgba(255,255,255,.14);color:#fff;border:2px dashed rgba(255,255,255,.55)}
 .rec-c.soon span{color:#e8f6ff}
 .rec-c.soon .pr{background:#FFC93C;color:#14213d}
+.explora{padding:22px clamp(16px,4vw,48px) 6px;background:#fff}
+.explora .ex-t{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+.ex-g{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ex-c{display:flex;align-items:center;gap:12px;padding:10px 14px 10px 10px;border:1px solid var(--brd);border-radius:16px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.ex-c:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.ex-c .th{flex:none;width:58px;height:58px;border-radius:12px;overflow:hidden;background:var(--surf);display:flex;align-items:center;justify-content:center}
+.ex-c .th img{width:100%;height:100%;object-fit:cover}
+.ex-c .th svg{width:30px;height:30px}
+.ex-c b{display:block;font-size:15px;line-height:1.2}
+.ex-c span{display:block;font-size:12.5px;color:var(--mt);line-height:1.3;margin-top:2px}
+.ex-c i{margin-left:auto;font-style:normal;font-weight:800;color:var(--mag)}
+.hero{padding-top:0;min-height:70svh}
+@media(max-width:1024px){.ex-g{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.ex-g{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;-webkit-overflow-scrolling:touch}.ex-c{flex:0 0 78%;scroll-snap-align:start}}
+.btn-ghost-digi{background:transparent!important;color:#fff!important;border:2px solid rgba(255,255,255,.7)!important;padding:11px 24px;font-size:17px}
+.digi-sec .btn-wrap{display:flex;gap:10px;flex-wrap:wrap}
 </style>
 </head>
 <body class="">
@@ -412,6 +428,16 @@ a.rec-c:hover{transform:translateY(-4px)}
   </div>
 </nav>
 <div class="stripe" style="margin-top:60px"><div class="s1"></div><div class="s2"></div><div class="s3"></div><div class="s4"></div><div class="s5"></div></div>
+
+<section class="explora" aria-label="Conoce más de RICCHARY">
+  <div class="ex-t">Conoce más de RICCHARY</div>
+  <div class="ex-g">
+    <a class="ex-c" href="/gorras/"><div class="th" style="background:#E8177A"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15a8 8 0 0 1 16 0"/><path d="M3 15h14c2 0 3.5.8 4 2H3z"/><path d="M12 7V5.5"/></svg></div><div><b>Gorras premium a detalle</b><span>Modelos, materiales y acabados</span></div><i>→</i></a>
+    <a class="ex-c" href="/chaquetas/"><div class="th" style="background:#00A896"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3 4 6l-1 15h5V10"/><path d="M15 3l5 3 1 15h-5V10"/><path d="M9 3l3 4 3-4"/><path d="M12 7v14"/></svg></div><div><b>Chaquetas a detalle</b><span>Telas, bordados y opciones</span></div><i>→</i></a>
+    <a class="ex-c" href="/disenos/"><div class="th" style="background:#FFC93C"><svg viewBox="0 0 24 24" fill="none" stroke="#14213d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 20 4"/><circle cx="18" cy="6" r="1.4"/><path d="M7 21c-2-1-3-3-2-5s4-2 6-1 4 0 5-2"/></svg></div><div><b>Recursos</b><span>Diseños de bordado, curso Wilcom y Visor Pro</span></div><i>→</i></a>
+    <a class="ex-c" href="/digitaliza/"><div class="th" style="background:#1565C0"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9h5M7 12h8"/></svg></div><div><b>Digitaliza tu empresa</b><span>Páginas web y catálogos desde $99</span></div><i>→</i></a>
+  </div>
+</section>
 
 <section class="hero">
   <div class="hcopy rev in">
@@ -438,15 +464,7 @@ a.rec-c:hover{transform:translateY(-4px)}
         <h3>Digitalización y automatización de tu empresa</h3>
         <p class="sub">Llevamos tu negocio de lo manual a lo digital.</p>
         <div class="servs"><div class="serv"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#1565C0"/><rect x="8" y="10" width="20" height="16" rx="2.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 15h20M12 12.5h.01M15 12.5h.01" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Páginas web</b><span>Tu empresa visible en Google.</span></div><div class="serv"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#E8177A"/><path d="M10 9h16v18H10zM14 14h8M14 18h8M14 22h5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Catálogo de productos</b><span>Interactivo, con precios y pedido por WhatsApp.</span></div><div class="serv"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#00A896"/><rect x="12" y="7" width="12" height="22" rx="2.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5 25h3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Apps a tu medida</b><span>Automatiza lo que haces a mano.</span></div><div class="serv"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#7B2D8B"/><circle cx="12" cy="18" r="3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="11" r="3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="25" r="3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14.6 16.5l6.8-4M14.6 19.5l6.8 4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Tu negocio en redes</b><span>Contenido y anuncios que atraen clientes.</span></div></div>
-        <p class="mini-t">Apps creadas por nosotros</p>
-        <div class="apps mini">
-          <a class="app" href="https://ricchary.com/#app"><img src="/img-app-ricchary.webp" alt="Ícono de la app RICCHARY Sistema de Gestión Comercial" width="160" height="160" loading="lazy"><div><b>Gestión Comercial</b><span>Cotiza, cobra y factura al SRI.</span></div></a>
-          <a class="app" href="https://ricchary.com/fichas/" rel="noopener"><img src="/img-app-fichas.webp" alt="Ícono de la app Fichas de Producción" width="160" height="160" loading="lazy"><div><b>Fichas de Producción</b><span>Fichas técnicas y guías para el taller.</span></div></a>
-          <a class="app" href="https://ricchary.com/kulqui/" rel="noopener"><img src="/img-app-kulqui.webp" alt="Ícono de la app Kulqui+" width="160" height="160" loading="lazy"><div><b>Kulqui+</b><span>Préstamos, reuniones y reportes de cajas comunales.</span></div></a>
-          <a class="app" href="https://ricchary.com/flash/" rel="noopener"><i class="dev">PRONTO</i><img src="/img-app-flash.webp" alt="Ícono de la app Flash Gestión" width="160" height="160" loading="lazy"><div><b>Flash Gestión</b><span>Ventas y comisiones.</span></div></a>
-          <div class="app"><i class="dev">PRONTO</i><svg class="bot" viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="12" fill="#25D366"/><path d="M23 10a13 13 0 0 0-11.2 19.6L10 36l6.6-1.7A13 13 0 1 0 23 10z" fill="#fff"/><rect x="15.5" y="17.5" width="15" height="11" rx="3.5" fill="#25D366"/><circle cx="20" cy="23" r="1.8" fill="#fff"/><circle cx="26" cy="23" r="1.8" fill="#fff"/><path d="M23 17.5v-3" stroke="#25D366" stroke-width="2" stroke-linecap="round"/><circle cx="23" cy="13.6" r="1.6" fill="#25D366"/></svg><div><b>CRM y bot de WhatsApp</b><span>Atención automática.</span></div></div>
-        </div>
-        <div class="btn-wrap"><a class="btn btn-primary js-wa" data-pos="apps" href="https://wa.me/593988928651?text=Hola%2C%20quiero%20digitalizar%20mi%20negocio" rel="noopener">Cuéntanos tu idea</a></div>
+        <div class="btn-wrap"><a class="btn btn-primary" href="/digitaliza/">Ver planes y precios</a><a class="btn btn-ghost-digi js-wa" data-pos="apps" href="https://wa.me/593988928651?text=Hola%2C%20quiero%20digitalizar%20mi%20negocio" rel="noopener">Cuéntanos tu idea</a></div>
       </div>
   </div>
 </section>

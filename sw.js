@@ -11,7 +11,7 @@
 
    ⚠️ AL SUBIR CAMBIOS: sube el número de CACHE (v4 → v5 → ...).
    ═══════════════════════════════════════════════════════════════ */
-const CACHE = 'ricchary-v16';
+const CACHE = 'ricchary-v17';
 
 // Rutas relativas: funcionan en este repo y en cualquier otro.
 const ASSETS = [
